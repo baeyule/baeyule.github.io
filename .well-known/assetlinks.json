@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.baeyule.randomalarm",
+        "sha256_cert_fingerprints": ["AE:3E:DE:76:30:41:75:91:1E:1C:1C:A5:40:59:3B:C0:D8:38:83:F2:BE:F0:CF:7F:2B:9E:04:A6:3D:A1:B0:04"]
+      }
+    }]
